@@ -180,7 +180,9 @@ A release is a tag in this fork, `machina/<upstream tag>-m<n>`, on a commit of `
 and a tag never moves. Each tag starts as a candidate, and P1's criteria through the bridge qualify
 it (below). machina's `docs/research/rig/firmware/inav-9.1.0.md` records the evidence and the
 verdict, and a candidate that fails is followed by `-m<n+1>`. The first candidate is
-`machina/9.1.0-m1`, on `062ea6e02`, qualified at local scale on Nov 20. A bridge pins the tag and
+`machina/9.1.0-m1`, on `062ea6e02`, qualified at local scale on Nov 20. The second,
+`machina/9.1.0-m2` on `a79f5445f` (Dec 2), is the same firmware with the written offer above
+naming where to ask for the source; its fast checks pass, 40 of 40. A bridge pins the tag and
 the commit it points to:
 `plugins/core_autopilot/inav/build.sh fork` clones the fork at the tag (instead of the G0 probe's
 clone of upstream plus patches), checks the commit hash, and builds with `machina/build.sh sitl`.
